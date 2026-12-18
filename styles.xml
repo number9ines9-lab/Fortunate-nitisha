@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.HallOfFame" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#B58B42</item>
+        <item name="colorPrimaryVariant">#76551F</item>
+        <item name="colorSecondary">#D9B76C</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#101014</item>
+        <item name="android:navigationBarColor">#101014</item>
+        <item name="android:windowBackground">#101014</item>
+    </style>
+</resources>
